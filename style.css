@@ -1,0 +1,351 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: url('css/bb.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  min-height: 100vh;
+  width: 100%;
+  padding: 20px;
+  font-family: 'Arial', 'Helvetica', sans-serif;
+}
+
+/* Header styling */
+.club-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* Club name - Professional gold color */
+.club-name {
+  font-size: 60px;
+  color: #D4AF37;
+  font-weight: bold;
+  margin: 20px 0 10px;
+  text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.8);
+  letter-spacing: 3px;
+}
+
+/* Club tagline */
+.club-tagline {
+  font-size: 24px;
+  color: #F4E4C1;
+  font-style: italic;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+  letter-spacing: 1px;
+}
+
+/* Logo styling - Professional header size */
+.logo {
+  width: 180px;
+  height: 180px;
+  object-fit: contain;
+  display: block;
+  margin: 30px auto;
+  border-radius: 50%;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 15px;
+}
+
+/* Section styling */
+section {
+  margin: 50px auto;
+  max-width: 900px;
+  padding: 40px;
+  background-color: rgba(0, 0, 0, 0.75);
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
+}
+
+/* About section specific styling */
+.about-section {
+  border: 2px solid #D4AF37;
+  background-color: rgba(0, 0, 0, 0.85);
+}
+
+.about-text {
+  font-size: 20px;
+  color: #E8E8E8;
+  line-height: 1.8;
+  text-align: justify;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+/* Headings - Professional gold/cream color */
+h2, h3 {
+  font-size: 35px;
+  color: #F4E4C1;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: center;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+  letter-spacing: 1px;
+}
+
+h4 {
+  font-size: 45px;
+  color: #F4E4C1;
+  font-weight: bold;
+  margin-bottom: 30px;
+  text-align: center;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+  letter-spacing: 1px;
+}
+
+/* Philosophy text - Clean white/cream */
+.philosophy-text {
+  font-size: 20px;
+  color: #E8E8E8;
+  line-height: 1.8;
+  text-align: justify;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+/* Image gallery - Professional sizing */
+.image-gallery {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin: 60px auto;
+  max-width: 1200px;
+  padding: 0 20px;
+}
+
+.gallery-image {
+  width: 100%;
+  max-width: 320px;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 3px solid rgba(244, 228, 193, 0.4);
+}
+
+.gallery-image:hover {
+  transform: scale(1.08);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.8);
+  border-color: rgba(244, 228, 193, 0.8);
+}
+
+/* Player list */
+h3 {
+  margin-top: 60px;
+}
+
+.player-list {
+  color: #D4E7D4;
+  font-size: 20px;
+  line-height: 1.8;
+  margin: 20px auto 60px;
+  max-width: 600px;
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 35px 35px 35px 55px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
+  border: 2px solid rgba(244, 228, 193, 0.3);
+}
+
+.player-list li {
+  margin-bottom: 12px;
+  font-weight: 500;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+/* Team container - Professional contact boxes */
+.team-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin: 50px auto;
+  max-width: 1100px;
+}
+
+.contact-box {
+  background-size: cover;
+  background-position: center;
+  width: 280px;
+  height: 320px;
+  border: 3px solid #F4E4C1;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 20px;
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+}
+
+.contact-box::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.3);
+  transition: background 0.4s ease;
+}
+
+.contact-box:hover::before {
+  background: rgba(0, 0, 0, 0.75);
+}
+
+.captain-box {
+  background-image: url('css/yamal.jpg');
+}
+
+.vice-captain-box {
+  background-image: url('css/vitinha.jpeg');
+}
+
+.coach-box {
+  background-image: url('css/chris.png');
+}
+
+/* Hide text by default */
+.contact-box h4,
+.contact-box p,
+.contact-box a {
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  position: relative;
+  z-index: 1;
+}
+
+/* Show text on hover */
+.contact-box:hover h4,
+.contact-box:hover p,
+.contact-box:hover a {
+  opacity: 1;
+}
+
+.contact-box:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.8);
+}
+
+.contact-box h4 {
+  margin: 10px 0;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+/* Professional role colors */
+.captain-box h4 {
+  color: #FFD700;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.vice-captain-box h4 {
+  color: #C0C0C0;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.coach-box h4 {
+  color: #CD7F32;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.contact-box p {
+  color: #F4E4C1;
+  margin: 15px 0;
+  font-weight: bold;
+  font-size: 24px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.contact-box a {
+  background: rgba(0, 0, 0, 0.85);
+  border: 2px solid #F4E4C1;
+  border-radius: 10px;
+  padding: 12px 18px;
+  color: #90EE90;
+  text-decoration: none;
+  text-align: center;
+  font-size: 14px;
+  font-weight: bold;
+  margin-top: 10px;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+}
+
+.contact-box a:hover {
+  background: rgba(244, 228, 193, 0.3);
+  color: #FFFFFF;
+  border-color: #FFFFFF;
+}
+
+/* Footer text - Professional green accent */
+.footer-text {
+  font-size: 32px;
+  color: #90EE90;
+  font-weight: bold;
+  text-align: center;
+  margin: 60px 0 40px;
+  text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.7);
+  letter-spacing: 2px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .club-name {
+    font-size: 42px;
+  }
+  
+  .club-tagline {
+    font-size: 18px;
+  }
+  
+  .logo {
+    width: 140px;
+    height: 140px;
+  }
+  
+  section {
+    padding: 25px;
+  }
+  
+  .gallery-image {
+    max-width: 100%;
+    height: 220px;
+  }
+  
+  h2, h3 {
+    font-size: 28px;
+  }
+  
+  h4 {
+    font-size: 36px;
+  }
+  
+  .philosophy-text, .about-text {
+    font-size: 18px;
+  }
+  
+  .player-list {
+    font-size: 18px;
+    padding: 25px 25px 25px 45px;
+  }
+  
+  .contact-box {
+    width: 250px;
+    height: 280px;
+  }
+  
+  .footer-text {
+    font-size: 26px;
+  }
+}
